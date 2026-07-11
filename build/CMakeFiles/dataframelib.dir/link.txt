@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdataframelib.a CMakeFiles/dataframelib.dir/src/expression.cpp.o CMakeFiles/dataframelib.dir/src/dag_node.cpp.o CMakeFiles/dataframelib.dir/src/eager_dataframe.cpp.o CMakeFiles/dataframelib.dir/src/lazy_dataframe.cpp.o CMakeFiles/dataframelib.dir/src/query_optimizer.cpp.o CMakeFiles/dataframelib.dir/src/io.cpp.o
+/usr/bin/ranlib libdataframelib.a

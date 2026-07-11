@@ -1,0 +1,3 @@
+/mnt/c/Users/Aakarsh Antriksh/Downloads/2024CS10430_4/project/build/CMakeFiles/dataframelib.dir
+/mnt/c/Users/Aakarsh Antriksh/Downloads/2024CS10430_4/project/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Aakarsh Antriksh/Downloads/2024CS10430_4/project/build/CMakeFiles/rebuild_cache.dir

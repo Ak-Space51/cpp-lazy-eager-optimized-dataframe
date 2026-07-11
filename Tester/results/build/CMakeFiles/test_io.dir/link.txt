@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/test_io.dir/test_io.cpp.o -o test_io  student_build/libdataframelib.a /usr/lib/x86_64-linux-gnu/libparquet.so.2400.0.0 /usr/lib/x86_64-linux-gnu/libarrow.so.2400.0.0 -ldl -lrt 

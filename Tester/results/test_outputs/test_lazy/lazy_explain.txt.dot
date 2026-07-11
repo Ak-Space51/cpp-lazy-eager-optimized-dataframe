@@ -1,0 +1,8 @@
+digraph Plan {
+  rankdir=BT;
+  n14 [label="Select"];
+  n13 [label="Filter"];
+  n12 [label="ScanCSV\n/mnt/c/Users/Aakarsh Antriksh/Downloads/2024CS10430_4/project/Tester/results/test_data/data.csv"];
+  n12 -> n13;
+  n13 -> n14;
+}
